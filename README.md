@@ -1,6 +1,5 @@
-CRM Empresa – Proyecto Laravel
-
-Este proyecto es un CRM desarrollado en Laravel cuyo objetivo es gestionar la información básica de una empresa. Incluye módulos completos con CRUD para:
+CRM Empresa – Proyecto en Laravel
+Este proyecto consiste en un sistema CRM creado con Laravel, pensado para gestionar la información esencial de una empresa. Incluye módulos completos con operaciones CRUD para:
 
 Clientes
 
@@ -10,61 +9,57 @@ Proveedores
 
 Empleados
 
-Facturas (relacionadas con clientes)
+Facturas (vinculadas a clientes)
 
-El sistema permite registrar, editar, eliminar y consultar información de cada módulo mediante una interfaz sencilla basada en Bootstrap.
+La aplicación permite añadir, modificar, eliminar y consultar datos de cada módulo mediante una interfaz sencilla construida con Bootstrap.
 
-REQUISITOS PARA EJECUTARLO
-
-Para poder ejecutar este proyecto necesitas:
+Requisitos para ejecutarlo
+Para poner en marcha este proyecto necesitas:
 
 PHP 8.1 o superior
 
 Composer
 
-MySQL / MariaDB
+MySQL o MariaDB
 
 Laravel 10
 
-Servidor local (XAMPP, Laragon, WAMP, etc.)
+Un servidor local (XAMPP, Laragon, WAMP, etc.)
 
-Git (para clonar el repositorio)
+Git para clonar el repositorio
 
-PASOS BÁSICOS DE INSTALACIÓN
+Pasos de instalación
+Clonar el repositorio:  
+git clone https://github.com/TU_USUARIO/crm-empresa.git
 
-Clonar el repositorio:
-git clone https://github.com/TU_USUARIO/crm-empresa.git (github.com in Bing)
-
-Entrar en la carpeta del proyecto:
+Acceder al proyecto:  
 cd crm-empresa
 
-Instalar dependencias:
+Instalar dependencias:  
 composer install
 
-Crear archivo .env:
+Crear el archivo .env:  
 cp .env.example .env
 
-Generar la APP_KEY:
+Generar la clave de la aplicación:  
 php artisan key:generate
 
 Configurar la base de datos en el archivo .env:
+
 DB_DATABASE=crm_empresa
 DB_USERNAME=tu_usuario
 DB_PASSWORD=tu_contraseña
-
-Ejecutar migraciones:
+Ejecutar las migraciones:  
 php artisan migrate
 
-Iniciar el servidor:
+Iniciar el servidor de desarrollo:  
 php artisan serve
 
-Abrir en el navegador:
-http://127.0.0.1:8000 (127.0.0.1 in Bing)
+Abrir la aplicación en el navegador:  
+http://127.0.0.1:8000
 
-AUTOR
+Autor
+Proyecto desarrollado por Alejandro para la asignatura de Empresariales.
 
-Proyecto desarrollado por Adolfo para la asignatura de Empresariales.
-
-LICENCIA
-
-Este proyecto es de uso académico.
+Licencia
+Proyecto destinado exclusivamente a fines académicos.
